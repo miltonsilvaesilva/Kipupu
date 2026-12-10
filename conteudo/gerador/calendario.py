@@ -65,6 +65,24 @@ C = [
 ("2026-12-26","08:00","B Revelação","Sábado perdido","Imagem","p20-ultimo-sabado","0*.png",
  "Último sábado do ano na fila da lavagem? 😅\n\nEm breve há uma forma melhor. Comenta FUNDADOR para seres dos primeiros. 👇"+H,
  "Texto: Último sábado do ano na fila? Em breve há uma forma melhor."),
+("2026-12-17","19:00","C Contagem","Como funciona","Carrossel 7","p21-sabado-kipupu","0*.png",
+ "Lembras-te do sábado de manhã das 08:00 às 10:30? 😅 Esta é a versão KiPUPU.\n\nAbrir a app, escolher a estação, mostrar o QR, lavar e avaliar. O resto do sábado é teu.\n\nComenta FUNDADOR para seres dos primeiros 100. 👇"+H,
+ "Carrossel que repete o sábado de manhã, agora com a KiPUPU: abrir a app, escolher a estação, mostrar o QR Code, lavar e avaliar. Cenário ilustrativo."),
+("2026-12-18","19:00","C Contagem","Comunidade","Imagem","p22-planos","0*.png",
+ "Estamos a desenhar os planos e queremos a tua opinião. 🙋\n\nQuantas lavagens por mês fazem sentido para ti? Responde aqui em baixo: A, B, C ou D.\n\nCada resposta ajuda-nos a criar um plano à tua medida."+H,
+ "Pergunta: Quantas lavagens por mês fazem sentido para ti? Opções: 2 por mês, 4 por mês, 8 por mês, todos os dias."),
+("2026-12-19","08:00","C Contagem","Sábado perdido","Imagem","p23-marca","0*.png",
+ "Missão de sábado: marca aqui o amigo que está neste momento na fila da lavagem. 😂👇\n\nE se quiseres ser dos primeiros 100 membros, comenta FUNDADOR."+H,
+ "Texto: Marca aquele amigo que passa o sábado na lavagem."),
+("2026-12-21","19:00","C Contagem","Bastidores","Carrossel 6","p24-certificada","0*.png",
+ "“Estação certificada” não é só uma expressão bonita. ✅\n\nCada estação é seleccionada, segue um padrão comum, regista cada serviço e é avaliada por ti.\n\nCondutor? Comenta FUNDADOR. Tens uma lavagem? Comenta ESTAÇÃO. 👇"+H,
+ "Carrossel sobre o que é uma estação certificada KiPUPU: seleccionada, padrão comum, cada serviço registado, avaliada pelos condutores."),
+("2026-12-22","19:00","C Contagem","Cuidar do carro","Carrossel 7","p25-viagem","0*.png",
+ "Vais viajar nas festas? 🚗 Antes de pegares na estrada, faz estas 5 verificações rápidas.\n\nGuarda este post 📌 e partilha com quem vai viajar. Boa viagem!"+H,
+ "Carrossel com 5 verificações antes de viajar: pneus, luzes, vidros e escovas, níveis de óleo e refrigeração, interior arrumado."),
+("2026-12-24","10:00","C Contagem","Comunidade","Imagem","p26-vespera","0*.png",
+ "Hoje, o carro pode esperar. 🎄 Aproveita a família.\n\nEm breve, tratamos disso por ti. Boas festas da equipa KiPUPU! 💙"+H,
+ "Texto: Hoje, não laves o carro. Aproveita a família. Em breve, tratamos disso por ti."),
 ]
 DIAS = ["seg","ter","qua","qui","sex","sab","dom"]
 import datetime as dt
@@ -81,6 +99,7 @@ for i, (data, hora, fase, pilar, fmt, pasta, pat, leg, alt) in enumerate(C, 1):
     for k, f in enumerate(files, 1): shutil.copy(f, os.path.join(dst, f"{k:02d}.png"))
     open(os.path.join(dst, "legenda.txt"), "w").write(leg + "\n\n---\nTexto alternativo: " + alt + "\n")
     rows.append(dict(n=i, data=data, dia=dia, hora=hora, fase=fase, pilar=pilar, formato=fmt, imagens=len(files), pasta=f"conteudo/agendar/{nome}", legenda=leg, alt=alt))
+rows.sort(key=lambda r: (r['data'], r['hora']))
 with open(os.path.join(ROOT, "conteudo", "calendario-nov-dez-2026.csv"), "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 md = ["# Calendário · 22 Nov – 26 Dez 2026", "", "Facebook + Instagram, ao mesmo tempo (no Meta Business Suite, marcar as duas contas). Horas de Luanda (WAT).", "Cada pasta em `conteudo/agendar/` tem as imagens por ordem e um `legenda.txt` pronto a copiar.", "",

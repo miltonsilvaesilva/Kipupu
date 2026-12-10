@@ -1,4 +1,4 @@
-# Calendário · 22 Nov – 26 Dez 2026
+# Calendário · 22 Nov – 26 Dez 2026 (26 posts)
 
 Facebook + Instagram, ao mesmo tempo (no Meta Business Suite, marcar as duas contas). Horas de Luanda (WAT).
 Cada pasta em `conteudo/agendar/` tem as imagens por ordem e um `legenda.txt` pronto a copiar.
@@ -23,6 +23,12 @@ Cada pasta em `conteudo/agendar/` tem as imagens por ordem e um `legenda.txt` pr
 | 16 | Sab 12/12 | 08:00 | B Revelação | Sábado perdido | Imagem | `2026-12-12_sab_08h00_16-natal` |
 | 17 | Seg 14/12 | 19:00 | B Revelação | Bastidores | Carrossel 6 (estações) | `2026-12-14_seg_19h00_17-parceiros` |
 | 18 | Ter 15/12 | 19:00 | B Revelação | Como funciona | Imagem | `2026-12-15_ter_19h00_18-passe` |
+| 21 | Qui 17/12 | 19:00 | C Contagem | Como funciona | Carrossel 7 | `2026-12-17_qui_19h00_21-sabado-kipupu` |
+| 22 | Sex 18/12 | 19:00 | C Contagem | Comunidade | Imagem | `2026-12-18_sex_19h00_22-planos` |
+| 23 | Sab 19/12 | 08:00 | C Contagem | Sábado perdido | Imagem | `2026-12-19_sab_08h00_23-marca` |
+| 24 | Seg 21/12 | 19:00 | C Contagem | Bastidores | Carrossel 6 | `2026-12-21_seg_19h00_24-certificada` |
+| 25 | Ter 22/12 | 19:00 | C Contagem | Cuidar do carro | Carrossel 7 | `2026-12-22_ter_19h00_25-viagem` |
+| 26 | Qui 24/12 | 10:00 | C Contagem | Comunidade | Imagem | `2026-12-24_qui_10h00_26-vespera` |
 | 19 | Sex 25/12 | 10:00 | B Revelação | Comunidade | Imagem | `2026-12-25_sex_10h00_19-feliz-natal` |
 | 20 | Sab 26/12 | 08:00 | B Revelação | Sábado perdido | Imagem | `2026-12-26_sab_08h00_20-ultimo-sabado` |
 
@@ -195,6 +201,60 @@ O teu passe KiPUPU é válido por poucos minutos e é lido na estação. Seguro 
 Comenta FUNDADOR para entrares na lista. 👇 #KiPUPU #Luanda
 
 *Texto alternativo:* Ecrã da app KiPUPU com o passe: plano mensal, 3 de 4 lavagens disponíveis e um QR Code. Texto: Mostra o QR. Lava. Avalia.
+
+### 21. Qui 17/12 · 19:00 · Carrossel 7
+
+Lembras-te do sábado de manhã das 08:00 às 10:30? 😅 Esta é a versão KiPUPU.
+
+Abrir a app, escolher a estação, mostrar o QR, lavar e avaliar. O resto do sábado é teu.
+
+Comenta FUNDADOR para seres dos primeiros 100. 👇 #KiPUPU #Luanda
+
+*Texto alternativo:* Carrossel que repete o sábado de manhã, agora com a KiPUPU: abrir a app, escolher a estação, mostrar o QR Code, lavar e avaliar. Cenário ilustrativo.
+
+### 22. Sex 18/12 · 19:00 · Imagem
+
+Estamos a desenhar os planos e queremos a tua opinião. 🙋
+
+Quantas lavagens por mês fazem sentido para ti? Responde aqui em baixo: A, B, C ou D.
+
+Cada resposta ajuda-nos a criar um plano à tua medida. #KiPUPU #Luanda
+
+*Texto alternativo:* Pergunta: Quantas lavagens por mês fazem sentido para ti? Opções: 2 por mês, 4 por mês, 8 por mês, todos os dias.
+
+### 23. Sab 19/12 · 08:00 · Imagem
+
+Missão de sábado: marca aqui o amigo que está neste momento na fila da lavagem. 😂👇
+
+E se quiseres ser dos primeiros 100 membros, comenta FUNDADOR. #KiPUPU #Luanda
+
+*Texto alternativo:* Texto: Marca aquele amigo que passa o sábado na lavagem.
+
+### 24. Seg 21/12 · 19:00 · Carrossel 6
+
+“Estação certificada” não é só uma expressão bonita. ✅
+
+Cada estação é seleccionada, segue um padrão comum, regista cada serviço e é avaliada por ti.
+
+Condutor? Comenta FUNDADOR. Tens uma lavagem? Comenta ESTAÇÃO. 👇 #KiPUPU #Luanda
+
+*Texto alternativo:* Carrossel sobre o que é uma estação certificada KiPUPU: seleccionada, padrão comum, cada serviço registado, avaliada pelos condutores.
+
+### 25. Ter 22/12 · 19:00 · Carrossel 7
+
+Vais viajar nas festas? 🚗 Antes de pegares na estrada, faz estas 5 verificações rápidas.
+
+Guarda este post 📌 e partilha com quem vai viajar. Boa viagem! #KiPUPU #Luanda
+
+*Texto alternativo:* Carrossel com 5 verificações antes de viajar: pneus, luzes, vidros e escovas, níveis de óleo e refrigeração, interior arrumado.
+
+### 26. Qui 24/12 · 10:00 · Imagem
+
+Hoje, o carro pode esperar. 🎄 Aproveita a família.
+
+Em breve, tratamos disso por ti. Boas festas da equipa KiPUPU! 💙 #KiPUPU #Luanda
+
+*Texto alternativo:* Texto: Hoje, não laves o carro. Aproveita a família. Em breve, tratamos disso por ti.
 
 ### 19. Sex 25/12 · 10:00 · Imagem
 

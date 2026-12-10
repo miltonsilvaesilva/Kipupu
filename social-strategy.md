@@ -97,7 +97,7 @@ Três coisas que nos distinguem nas redes:
 |---|---|---|
 | **A. Teaser** | 22 Nov – 4 Dez | Pilar 1 (a dor) + mistério. "Vem aí algo que vai popar o teu sábado." Sem revelar tudo |
 | **B. Revelação** | 5 – 15 Dez (abre a lista de fundadores a 5 Dez) | O que é a KiPUPU, como funciona, o significado do nome. **Abre a lista de fundadores** |
-| **C. Contagem** | 16 Dez até ao lançamento (lote 16–24 Dez por fazer) | Bastidores das estações certificadas, perguntas e respostas, "faltam X dias", urgência real (100 lugares) |
+| **C. Contagem** | 16 Dez até ao lançamento (lote 16–24 Dez pronto: posts #21–#26) | Bastidores das estações certificadas, perguntas e respostas, "faltam X dias", urgência real (100 lugares) |
 | **D. Lançamento** | Dia L | Rever a estratégia: entram testemunhos reais, TikTok em avaliação, CTA passa a "descarrega a app" |
 
 **Medição:** a WoopSocial (ou o Meta Business Suite) agenda e publica. A medição faz-se lendo à mão as estatísticas nativas do Meta e as inscrições no formulário, uma vez por semana. Não há painel automático.

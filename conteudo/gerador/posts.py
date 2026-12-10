@@ -78,3 +78,35 @@ P["p18-passe"] = [dict(t="phone", theme="light", kicker="O teu passe", title="Mo
 P["p19-feliz-natal"] = [dict(t="statement", theme="cyan", kicker="25 de Dezembro", title="Feliz Natal! 🎄", sub="Da equipa KiPUPU para ti e para a tua família. Que o próximo ano traga mais tempo para o que importa.", band=True)]
 
 P["p20-ultimo-sabado"] = [dict(t="statement", theme="dark", kicker="26 de Dezembro", title="Último sábado do ano <span>na fila?</span>", sub="Em breve há uma forma melhor.", cta="Comenta <b>FUNDADOR</b> 👇", logo=True)]
+
+# ---- Lote 16–24 Dez (fase C: contagem, sem data de lançamento anunciada) ----
+P["p21-sabado-kipupu"] = [
+ dict(t="statement", theme="dark", kicker="Lembras-te disto?", title="Sábado de manhã.<br>Versão <span>KiPUPU.</span>", sub="O mesmo sábado, sem fila, sem “depende”, sem sorte.", swipe=True, logo=True),
+ dict(t="card", theme="light", n="1/5", emoji="📱", time="08:00", title="Abrir a app", body="O teu plano já está pago. Sabes quantas lavagens tens este mês."),
+ dict(t="card", theme="light", n="2/5", emoji="📍", time="08:05", title="Escolher a estação", body="A estação certificada mais próxima, aberta agora."),
+ dict(t="card", theme="light", n="3/5", emoji="🔳", title="Mostrar o QR Code", body="Sem negociar e sem dinheiro vivo. O passe é lido na estação."),
+ dict(t="card", theme="light", n="4/5", emoji="💧", title="Lavar", body="O mesmo padrão em qualquer estação da rede. Fica registado no histórico do carro."),
+ dict(t="card", theme="light", n="5/5", emoji="⭐", title="Avaliar", body="Dás nota ao serviço. Se algo correr mal, abres uma reclamação."),
+ dict(t="statement", theme="cyan", kicker="O resto do sábado", title="É teu.", sub="Cenário ilustrativo. O tempo de lavagem depende da estação e do serviço.", cta="Comenta <b>FUNDADOR</b> 👇", band=True),
+]
+P["p22-planos"] = [dict(t="poll", theme="dark", kicker="Ajuda-nos a desenhar os planos", title="Quantas lavagens por mês fazem sentido para ti?",
+   opts=["2 por mês", "4 por mês (uma por semana)", "8 por mês", "Todos os dias, é Luanda 😅"], sub="Responde nos comentários: <b style='color:#fff'>A, B, C ou D</b>")]
+P["p23-marca"] = [dict(t="statement", theme="cyan", kicker="Missão de sábado", title="Marca aquele amigo que passa o sábado na lavagem. 👇", sub="Ele vai agradecer-te. (Ou não. Mas o carro vai.)", cta="E comenta <b>FUNDADOR</b> para entrares na lista", band=True)]
+P["p24-certificada"] = [
+ dict(t="statement", theme="dark", kicker="Rede KiPUPU", title="O que quer dizer <span>“estação certificada”?</span>", swipe=True, logo=True),
+ dict(t="card", theme="light", n="1/4", emoji="🔍", title="Seleccionada", body="Cada estação é escolhida pela equipa KiPUPU antes de entrar na rede."),
+ dict(t="card", theme="light", n="2/4", emoji="📏", title="Um padrão comum", body="O mesmo serviço e a mesma qualidade, seja qual for a estação."),
+ dict(t="card", theme="light", n="3/4", emoji="🧾", title="Cada serviço registado", body="Cada lavagem fica no histórico do teu carro. Sem papel, sem dúvidas."),
+ dict(t="card", theme="light", n="4/4", emoji="⭐", title="Avaliada por ti", body="As tuas notas contam. A qualidade é acompanhada de forma contínua."),
+ dict(t="statement", theme="cyan", kicker="Queres fazer parte?", title="Condutor ou dono de lavagem?", sub="Condutores: comenta FUNDADOR. Estações: comenta ESTAÇÃO.", cta="Comenta 👇", band=True),
+]
+P["p25-viagem"] = [
+ dict(t="statement", theme="dark", kicker="Viagem de fim de ano 🚗", title="Antes de pegares na <span>estrada.</span>", sub="5 verificações rápidas para viajar mais tranquilo.", swipe=True, logo=True),
+ dict(t="card", theme="light", n="1/5", emoji="🛞", title="Pneus", body="Confirma a pressão (está no manual ou na porta do condutor) e o estado do piso. Não te esqueças do pneu sobressalente."),
+ dict(t="card", theme="light", n="2/5", emoji="💡", title="Luzes", body="Faróis, piscas e luzes de travão. Pede a alguém para ver por fora."),
+ dict(t="card", theme="light", n="3/5", emoji="🪟", title="Vidros e escovas", body="Pára-brisas limpo por dentro e por fora, escovas em bom estado e água no depósito."),
+ dict(t="card", theme="light", n="4/5", emoji="🛢️", title="Níveis", body="Óleo e líquido de refrigeração. Em caso de dúvida, passa por uma oficina antes de sair."),
+ dict(t="card", theme="light", n="5/5", emoji="🧳", title="Interior arrumado", body="Nada solto no tablier ou no banco de trás. Numa travagem, tudo voa."),
+ dict(t="statement", theme="cyan", kicker="Boa viagem!", title="Guarda e partilha com quem vai viajar.", sub="Da equipa KiPUPU. 💙", band=True),
+]
+P["p26-vespera"] = [dict(t="statement", theme="dark", kicker="24 de Dezembro 🎄", title="Hoje, não laves o carro.", title2="Aproveita a família.", sub="Em breve, tratamos disso por ti.", logo=True)]

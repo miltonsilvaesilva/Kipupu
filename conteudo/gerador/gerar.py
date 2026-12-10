@@ -8,6 +8,11 @@ OUT = os.path.join(ROOT, "conteudo", "design")
 LOGOS = os.path.join(ROOT, "marca", "logotipos")
 
 CSS = """
+.time{font:700 96px/1 Lexend;color:#C2551A;margin-top:50px}
+.opts{margin-top:50px;display:grid;gap:20px}
+.op{display:flex;align-items:center;gap:30px;background:#0B3A5A;border-radius:28px;padding:22px 32px;font:500 42px Lexend;color:#fff}
+.op b{width:78px;height:78px;border-radius:50%;background:var(--cyan);color:var(--night);display:flex;align-items:center;justify-content:center;font:700 40px Lexend;flex:none}
+.op.last b{background:var(--orange);color:#fff}
 :root{--navy:#003A5D;--night:#062B45;--cyan:#28FFF8;--orange:#F26B1D;--peach:#FFE6D5;--bg:#F4F7F9;--ink:#0E2233;--muted:#4F6475;--teal:#0A7C86}
 *{margin:0;box-sizing:border-box}body{background:#777;font-family:Inter,sans-serif}
 .s{width:1080px;height:1350px;position:relative;overflow:hidden;padding:110px 96px;display:flex;flex-direction:column}
@@ -18,6 +23,7 @@ h1{font:700 96px/1.07 Lexend;margin-top:56px}
 .dark h1 span{color:var(--cyan)}.light h1 span{color:var(--navy);background:linear-gradient(transparent 62%,var(--cyan) 62%)}.cyan h1 span{color:var(--teal)}
 h1 .o{color:#C2551A}
 .t2{font:600 64px/1.15 Lexend;margin-top:44px;color:var(--teal)}
+.dark .t2{color:var(--cyan)}
 .sub{font:500 40px/1.4 Inter;margin-top:44px}.dark .sub{color:#A9C2D3}.light .sub{color:var(--muted)}.cyan .sub{color:#064A57}
 .cta{align-self:flex-start;margin-top:56px;font:600 44px Lexend;padding:30px 50px;border-radius:999px}
 .dark .cta{background:var(--cyan);color:var(--night)}.cyan .cta{background:var(--night);color:#fff}.cyan .cta b{color:var(--cyan)}.light .cta{background:var(--navy);color:#fff}.light .cta b{color:var(--cyan)}
@@ -74,7 +80,7 @@ def qr_svg():
 
 def foot(d, theme):
     if d.get("band"): return '<div class="band"><img src="logo-branco.webp"></div>'
-    if d["t"] in ("bingo", "compare", "phone"): return '<img class="ico" src="icone-cor.png" style="top:96px;bottom:auto;height:64px">'
+    if d["t"] in ("bingo", "compare", "phone", "poll"): return f'<img class="ico" src="{"icone-branco" if theme == "dark" else "icone-cor"}.png" style="top:96px;bottom:auto;height:64px">'
     if d.get("logo") or d["t"] in ("statement", "stat", "chat", "steps"):
         if theme == "dark": return '<img class="logo" src="logo-branco.webp">'
         if theme == "light": return '<img class="logo" src="logo-cor.webp">'
@@ -92,7 +98,11 @@ def slide(d):
         h.append("</div>")
         if d.get("swipe"): h.append('<div class="swipe">Desliza →</div>')
     elif t == "card":
-        h.append(f'<div class="n">{d["n"]}</div>{k}<div class="card"><div class="emo">{d["emoji"]}</div><h2>{d["title"]}</h2><p>{d["body"]}</p></div><img class="ico" src="icone-cor.png">')
+        tm = f'<div class="time">{d["time"]}</div>' if d.get("time") else ""
+        h.append(f'<div class="n">{d["n"]}</div>{k}<div class="card"><div class="emo">{d["emoji"]}</div>{tm}<h2{" style=margin-top:8px" if tm else ""}>{d["title"]}</h2><p>{d["body"]}</p></div><img class="ico" src="icone-cor.png">')
+    elif t == "poll":
+        ops = "".join(f'<div class="op{" last" if i == len(d["opts"])-1 else ""}"><b>{"ABCD"[i]}</b>{o}</div>' for i, o in enumerate(d["opts"]))
+        h.append(f'{k}<h1 style="font-size:84px;margin-top:40px">{d["title"]}</h1><div class="opts">{ops}</div><div class="sub" style="margin-top:36px">{d["sub"]}</div>')
     elif t == "chat":
         h.append(f'{k}<div class="chat"><div class="b1">{d["q"]}</div><div class="b2">{d["a"]}</div></div><div class="mid"><h1 style="margin-top:0">{d["title"]}</h1><div class="sub">{d["sub"]}</div></div>')
     elif t == "bingo":
