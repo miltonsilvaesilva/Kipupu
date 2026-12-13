@@ -10,6 +10,12 @@ Cada pasta tem um post: `data_dia_hora_nº-tema/`, com as imagens `01.png`, `02.
    > 👇 Comenta QUERO num post para saberes primeiro
 4. Criar a folha de inscritos a partir de `conteudo/folha-inscritos.csv` (Google Sheets) e partilhá-la só com a equipa.
 
+## Contacto nas páginas: WhatsApp +244 973 538 500
+- **Facebook:** Página → Editar → **Adicionar botão** → "Enviar mensagem no WhatsApp" → número +244 973 538 500. Em **Sobre** → Informações de contacto, adicionar o mesmo número.
+- **Instagram:** Editar perfil → **Opções de contacto** → WhatsApp / Telefone → +244 973 538 500. Aparece o botão "WhatsApp" no perfil.
+- Link directo para usar em respostas e stories: **wa.me/244973538500**
+- Ter a app **WhatsApp Business** nesse número, com o perfil KiPUPU (logótipo, descrição, horário) e uma mensagem de boas-vindas automática.
+
 ## Para cada post (cerca de 2 minutos)
 1. Meta Business Suite → **Planeador** (ou *Criar publicação*).
 2. Em "Publicar em", marcar **Facebook e Instagram**.

@@ -76,6 +76,7 @@
 - **Quem produz conteúdo:** as **estações parceiras e os condutores** (UGC), com a equipa KiPUPU a coordenar, editar e publicar. Ver regras de consentimento abaixo.
 - **Handles:** Facebook **facebook.com/kipupu.oficial** (Página "KiPUPU", categoria *Lavagem de automóveis*) · Instagram **@kipupu.oficial** (nome de perfil "KiPUPU · Lavagem auto em Luanda"). Antigo @kipupu.ao2026 já não funciona. @kipupu e @kipupu.ao não estavam disponíveis.
 - **Bio actual (FB e IG):** "A plataforma que lava o teu carro 💧 Subscrição mensal · rede de estações certificadas · Luanda / 👇 Comenta QUERO num post para saberes primeiro". A 05/12 trocar QUERO por FUNDADOR.
+- **Telefone e WhatsApp (oficial):** **+244 973 538 500** (WhatsApp Business: atendimento, inscrições e estações). Link directo: wa.me/244973538500
 - **Site:** kipupu.co.ao (previsto)
 - **Idioma:** Português (Angola).
 

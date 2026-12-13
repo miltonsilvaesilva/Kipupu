@@ -41,7 +41,7 @@ Seguidores e alcance só servem de contexto. Não são o objectivo.
 - "Boa! Vais ser dos primeiros a saber. Já te escrevemos."
 
 **Modelo de mensagem privada:**
-> Olá! Obrigado pelo interesse na KiPUPU 💧 Estamos a preparar o lançamento em Luanda e vais ser dos primeiros a saber. Para te avisarmos, diz-nos o teu nome e o bairro onde costumas andar de carro. Se preferires receber a novidade por WhatsApp, deixa o número (é opcional).
+> Olá! Obrigado pelo interesse na KiPUPU 💧 Estamos a preparar o lançamento em Luanda e vais ser dos primeiros a saber. Para te avisarmos, diz-nos o teu nome e o bairro onde costumas andar de carro. Se preferires receber a novidade por WhatsApp, deixa o número (é opcional) ou fala connosco directamente: +244 973 538 500.
 
 ## 2. Canais
 
@@ -49,7 +49,7 @@ Seguidores e alcance só servem de contexto. Não são o objectivo.
 |---|---|---|
 | **Instagram** | **Principal para condutores.** Reels, carrosséis, stories | Público urbano com telemóvel, o mesmo que vai usar a app. Formato visual, bom para mostrar "antes/depois" e o processo |
 | **Facebook** | **Alcance e estações.** O mesmo conteúdo adaptado, mais grupos locais | É a rede com mais alcance em Angola. Donos de lavagens e condutores mais velhos estão aqui. Os grupos de Luanda (automóveis, bairros) servem para chegar a novas pessoas |
-| WhatsApp Business | Atendimento e inscrições, não é canal de conteúdo | Onde as conversas fecham |
+| WhatsApp Business (+244 973 538 500) | Atendimento e inscrições, não é canal de conteúdo | Onde as conversas fecham |
 
 **O que deixamos de fora, de propósito:**
 - **TikTok:** só depois do lançamento, quando já houver vídeo real de lavagens e capacidade para mais um canal.
